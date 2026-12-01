@@ -6,9 +6,9 @@ The aim of this project was to design and develop a football match tracking appl
 
 The application was designed using a modular structure to improve maintainability, readability and code reusability. There are 3 main modules, Football_Match_Tracker.py for the text-based application, Football_Match_Tracker_GUI.py for the GUI version, and the shared module matchLib.py containing all the core functionality. The application uses a custom Match class to store all the information for each match, while using lists and dictionaries to store retrieved match records ready for sorting, searching and more. Algorithms such as linear searching, Python's in built sort functionality and custom statistical calculations were implemented throughout the application. Additionally, the text-based version was designed using a numbered menu system, requiring users to select the number of the function they wished to perform. On the other hand, the GUI version was developed using buttons, labels and scrollable text areas to provide a more user-friendly experience. 
 
-The shared module was used to implement the core functionality of the application including file handling, match record formatting, searching, sorting and statistical calculations. The functionality enabled both versions of the application to provide identical features whilst maintaining consistent behaviour and results. As a result, users are able to manage their match records efficiently regardless of whether they chose to use the text-based or graphical version of the application.
+The shared module was used to implement the core functionality of the application, including file handling, match record formatting, searching, sorting and statistical calculations. The functionality enabled both versions of the application to provide identical features whilst maintaining consistent behaviour and results. As a result, users are able to manage their match records efficiently regardless of whether they ch0ose to use the text-based or graphical version of the application.
 
-The completed application provides football supporters with a comprehensive tool for recording and analysing their attendance history. Through a combination of record management, searching, sorting and statistical analysis features, user are able to build a personalised digital diary of the matches they have attended whilst gaining useful insights from the data collected.
+The completed application provides football supporters with a comprehensive tool for recording and analysing their attendance history. Through a combination of record management, searching, sorting and statistical analysis features, users are able to build a personalised digital diary of the matches they have attended whilst gaining useful insights from the data collected.
 
 ## Features
 
@@ -76,6 +76,11 @@ python Football_Match_Tracker_GUI.py
 ![GUI view matches](screenshots/GUI-view.png)
 
 
-## GitHub Development
+## GitHub Development (For coursework marking)
 
-(mention how commits were done, branches used and the general workflow)
+Git and GitHub were used throughout development of the application to manage version control and track changes made to the project. Development progress was recorded through a series of commits using descriptive commit messages, allowing individual features and improvements to be tracked over time.
+
+Branching was also utilised during development to isolate certain tasks before they were merged back into the main branch through pull requests. For example, the validation-improvements branch was created to implement input validation for match scores, performance ratings and travel distances, whilst the documentation branch was used to develop and refine the project documentation, including this README file.
+
+The repository also includes a .gitignore file to prevent automatically generated files, such as __pycache__ and the .txt file used to store personal match records, from being tracked within version control.
+
