@@ -58,22 +58,22 @@ python Football_Match_Tracker_GUI.py
 ## Screenshots
 
 ### - Main menu screen for the text based application:
-![text main menu](https://github.com/BenLang-05/Football-Match-Tracker/blob/Documentation/screenshots/Text-based-main-menu.png)
+![text main menu](screenshots/Text-based-main-menu.png)
 
 ### - Add match screen for the text based application:
-![text add match](https://github.com/BenLang-05/Football-Match-Tracker/blob/Documentation/screenshots/text-based-add-match.png)
+![text add match](screenshots/text-based-add-match.png)
 
 ### - Search match screen for the text based application:
-![text search match](https://github.com/BenLang-05/Football-Match-Tracker/blob/Documentation/screenshots/Text-based-search.png)
+![text search match](screenshots/Text-based-search.png)
 
 ### - Main menu screen for the GUI application:
-![GUI main menu](https://github.com/BenLang-05/Football-Match-Tracker/blob/Documentation/screenshots/GUI-main-menu.png)
+![GUI main menu](screenshots/GUI-main-menu.png)
 
 ### - Add match screen for the GUI application:
-![GUI add match](https://github.com/BenLang-05/Football-Match-Tracker/blob/Documentation/screenshots/GUI-add-match.png)
+![GUI add match](screenshots/GUI-add-match.png)
 
 ### - View matches screen for the GUI application:
-![GUI view matches](https://github.com/BenLang-05/Football-Match-Tracker/blob/Documentation/screenshots/GUI-view.png)
+![GUI view matches](screenshots/GUI-view.png)
 
 
 ## GitHub Development
