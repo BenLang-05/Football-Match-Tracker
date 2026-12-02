@@ -11,6 +11,7 @@ fav_team = input("Please enter the team you support: ")
 print("Good choice!")
      
 # -----------------------------------------------------------------------------------------------------------
+# add match record by inputting the relavent data which will be validated by the system and stored in the cutom Match class
 
 def add_match():
      date = input("Please enter the date in the form dd/mm/yyyy: ")
@@ -56,6 +57,7 @@ def add_match():
      print("\n---- Match saved successfully! ----\n")
 
 # -----------------------------------------------------------------------------------------------------------
+# view matches using the load_matches and display_match functions specified in the shared module
 
 def view_match():
      matches = load_matches()
@@ -64,6 +66,7 @@ def view_match():
           print(display_match(match))
 
 # -----------------------------------------------------------------------------------------------------------
+# ask the user what method they want to sort by for the system to call the relavent functions from the shared module
 
 def sort_match():
      print("1. Date Asc \n2. Date Desc\n3. Rating Asc \n4. Rating Desc \n5. Distance Asc \n6. Distance Desc \n")
@@ -104,6 +107,7 @@ def sort_match():
             print("\n---- Invalid entry ----")
 
 # -----------------------------------------------------------------------------------------------------------
+# ask the user for a search term to check against each match record to find a match and display it
 
 def search_match():
      
@@ -123,6 +127,7 @@ def search_match():
         print("\n---- No matches found! ----")
 
 # -----------------------------------------------------------------------------------------------------------
+# give the user some options of statistics they can view and call the relavent functions from the shared module to output these useful insights
 
 def view_stats():
 
@@ -183,6 +188,7 @@ def view_stats():
                      print("\n---- Invalid entry ----\n")
 
 # -----------------------------------------------------------------------------------------------------------
+# ask the user for the date of the match they want to edit, then ask what variable they want to change and update it with the new data and call the save_match function
 
 def edit_match():
      matches = load_matches()
@@ -217,6 +223,7 @@ def edit_match():
      print("\n---- Match edited successfully! ----")
 
 # -----------------------------------------------------------------------------------------------------------
+# ask the user for the date of the match they want to delete so the system can find the match and remove it from the records
 
 def delete_match():
      matches = load_matches()
@@ -237,6 +244,7 @@ def delete_match():
      print("\n---- Match deleted successfully! ----")
 
 # -----------------------------------------------------------------------------------------------------------
+# present the user with the main menu options and handle the input to call the relavent function
 
 while True:
 
