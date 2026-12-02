@@ -14,7 +14,8 @@ class Application(tk.Frame):
         self.welcome()
 
 #--------------------------------------------------------------------------------------
-
+# present the user with the welcome screen where they input their favourite team 
+  
     def welcome(self):
     
         for widget in self.winfo_children():
@@ -36,14 +37,16 @@ class Application(tk.Frame):
         self.EXIT.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
-
+# save the favourite team as a variable before sending the user to the main menu
+  
     def start_app(self):
         self.fav_team = self.enterTeam.get()
         if not self.fav_team:
           return
         self.main_menu()
 #--------------------------------------------------------------------------------------
-
+# create a text area used for when records will be displayed
+  
     def text_area(self):
         self.scrollbar = tk.Scrollbar(self)
         self.output_text = tk.Text(self, width = 60, height = 30, yscrollcommand=self.scrollbar.set)
@@ -53,7 +56,8 @@ class Application(tk.Frame):
         self.output_text.pack(fill="both",expand=True)
         
 #--------------------------------------------------------------------------------------
-    
+# present the user with the main menu with each options being displayed as a button which is linked to its relavent function
+  
     def main_menu(self):
     
         for widget in self.winfo_children():
@@ -88,7 +92,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
     
 #--------------------------------------------------------------------------------------
-    
+# add match record by asking the user for all the data
+  
     def add_match(self):
     
         for widget in self.winfo_children():
@@ -150,7 +155,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
     
 #--------------------------------------------------------------------------------------
-    
+# save match data as a record by validating the inputs and adding each variable to a new instance of the Match class 
+  
     def save_match(self):
         date = self.enterDate.get()
         homeT = self.enterHomeT.get()
@@ -201,7 +207,8 @@ class Application(tk.Frame):
         self.lblSaved.pack()        
     
 #--------------------------------------------------------------------------------------
-    
+# view matches in the text area using the load_matches and display_match functions 
+  
     def view_match(self):
         
         for widget in self.winfo_children():
@@ -218,7 +225,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
-    
+# present the user with the menu for choosing the method of sorting they wish to select and link to the relevant functions 
+  
     def sort_menu(self):
         for widget in self.winfo_children():
             widget.destroy()
@@ -246,8 +254,11 @@ class Application(tk.Frame):
 
         self.btnReturn = tk.Button(self, text="Return", fg="blue", command=self.main_menu)
         self.btnReturn.pack(side="bottom")
+      
 #--------------------------------------------------------------------------------------
-    def show_sort_date(self, reverse_order):
+# sort the list by date (depending on the asc or desc order chosen) and display the results 
+
+  def show_sort_date(self, reverse_order):
         for widget in self.winfo_children():
             widget.destroy()
     
@@ -262,6 +273,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
+# sort the list by rating (depending on the asc or desc order chosen) and display the results 
 
     def show_sort_rating(self, reverse_order):
         for widget in self.winfo_children():
@@ -278,7 +290,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
-    
+# sort the list by distance travelled (depending on the asc or desc order chosen) and display the results 
+
     def show_sort_distance(self, reverse_order):
         for widget in self.winfo_children():
             widget.destroy()
@@ -294,6 +307,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
+# present the user with the menu for choosing which statistic to view 
 
     def stats_menu(self):
         for widget in self.winfo_children():
@@ -324,6 +338,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
+# display the home versus away stats
 
     def show_hva(self):
         for widget in self.winfo_children():
@@ -342,7 +357,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
-    
+# display win percentage stats
+
     def show_win_percent(self):
         for widget in self.winfo_children():
             widget.destroy()
@@ -360,6 +376,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
      
 #--------------------------------------------------------------------------------------
+# display total goals stats
 
     def show_total_goals(self):
         for widget in self.winfo_children():
@@ -379,6 +396,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
+# display average rating stats
 
     def show_avg_rating(self):
         for widget in self.winfo_children():
@@ -396,6 +414,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
+# display stadiums visited stats
 
     def show_stad_visited(self):
         for widget in self.winfo_children():
@@ -415,6 +434,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
         
 #--------------------------------------------------------------------------------------
+# display total distance stats
 
     def show_total_miles(self):
         for widget in self.winfo_children():
@@ -433,6 +453,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
+# ask the user for the search term they wish to find 
 
     def search_menu(self):
         
@@ -452,6 +473,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
+# compare search term with data in match records and display results 
+
     def search_results(self):
 
         search = self.enterSearch.get().lower()
@@ -479,6 +502,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
+# ask the user for the date of the match they wish to edit
 
     def edit_menu(self):
         
@@ -499,7 +523,8 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
-        
+# present the user with the options of which variable to edit from the chosen match
+
     def edit_options(self):
 
         self.dateForEdit = self.enterEdit.get()
@@ -541,6 +566,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
 
 #--------------------------------------------------------------------------------------
+# replace the old data with the new data for the chosen variable
 
     def edit_field(self, index):
         self.index = index
@@ -561,6 +587,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
+# save the updated match record
 
     def save_edit(self):
 
@@ -594,6 +621,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
+# ask the user for the date of the match they wish to delete
 
     def delete_menu(self):
         for widget in self.winfo_children():
@@ -619,6 +647,7 @@ class Application(tk.Frame):
         self.btnReturn.pack(side="bottom")
       
 #--------------------------------------------------------------------------------------
+# locate the chosen match record to remove it from the records 
 
     def save_delete(self):
               
