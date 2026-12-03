@@ -258,7 +258,7 @@ class Application(tk.Frame):
 #--------------------------------------------------------------------------------------
 # sort the list by date (depending on the asc or desc order chosen) and display the results 
 
-  def show_sort_date(self, reverse_order):
+    def show_sort_date(self, reverse_order):
         for widget in self.winfo_children():
             widget.destroy()
     
